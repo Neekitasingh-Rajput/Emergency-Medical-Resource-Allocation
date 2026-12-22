@@ -1,0 +1,7 @@
+P1|Critical|Z1|a1|H1|Dispatched
+P3|Critical|Z3|a3|H2|Dispatched
+P5|Critical|Z1|a2|H1|Dispatched
+P2|Moderate|Z2|—|—|Queued
+P6|Moderate|Z3|a4|H2|Dispatched
+P4|Low|Z2|—|—|Queued
+P7|Low|Z1|—|—|Queued
